@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collections | Pandora Boutique</title>
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- 🌸 Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand text-pink fw-bold" href="index.html">PANDORA</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="shopby.html">Shop By</a></li>
+          <li class="nav-item"><a class="nav-link active text-pink" href="collections.html">Collections</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html">Cart 🛒</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 🌸 Collections Page -->
+  <section class="container py-5" style="margin-top: 80px;">
+    <h2 class="text-center text-pink mb-5">Exclusive Festival Collections</h2>
+
+    <!-- 🪔 Diwali Collection -->
+    <div class="mb-5">
+      <h3 class="text-center text-pink mb-4">✨ Diwali Collection ✨</h3>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm border-0 hover-zoom">
+            <img src="images/collections/necklace.jpg" class="card-img-top" alt="Gold Diwali Necklace" />
+            <div class="card-body text-center">
+              <h5 class="card-title">Gold Diwali Necklace</h5>
+              <p class="text-muted">₹3,499</p>
+              <button class="btn btn-pink" onclick="addToCart({id:17, name:'Gold Diwali Necklace', price:3499, quantity:1})">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm border-0 hover-zoom">
+            <img src="images/collections/bracelet.jpg" class="card-img-top" alt="Festive Bracelet Set" />
+            <div class="card-body text-center">
+              <h5 class="card-title">Festive Bracelet Set</h5>
+              <p class="text-muted">₹2,299</p>
+              <button class="btn btn-pink" onclick="addToCart({id:18, name:'Festive Bracelet Set', price:2299, quantity:1})">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 🌙 Eid Collection -->
+    <div class="mb-5">
+      <h3 class="text-center text-pink mb-4">🌙 Eid Collection 🌙</h3>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm border-0 hover-zoom">
+            <img src="images/collections/sliverearring.jpg" class="card-img-top" alt="Silver Crescent Earrings" />
+            <div class="card-body text-center">
+              <h5 class="card-title">Silver Chandhubali Earrings</h5>
+              <p class="text-muted">₹1,999</p>
+              <button class="btn btn-pink" onclick="addToCart({id:19, name:'Silver Crescent Earrings', price:1999, quantity:1})">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm border-0 hover-zoom">
+            <img src="images/collections/oxidisednecklace.jpg" class="card-img-top" alt="Eid Moon Necklace" />
+            <div class="card-body text-center">
+              <h5 class="card-title">Oxidised Necklace</h5>
+              <p class="text-muted">₹2,799</p>
+              <button class="btn btn-pink" onclick="addToCart({id:20, name:'Eid Moon Necklace', price:2799, quantity:1})">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 🎄 Christmas Collection -->
+    <div>
+      <h3 class="text-center text-pink mb-4">🎄 Christmas Collection 🎄</h3>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm border-0 hover-zoom">
+            <img src="images/collections/starpendant.jpg" class="card-img-top" alt="Crystal Star Pendant" />
+            <div class="card-body text-center">
+              <h5 class="card-title">Crystal Star Pendant</h5>
+              <p class="text-muted">₹2,499</p>
+              <button class="btn btn-pink" onclick="addToCart({id:21, name:'Crystal Star Pendant', price:2499, quantity:1})">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card shadow-sm border-0 hover-zoom">
+            <img src="images/collections/charmbrace.jpg" class="card-img-top" alt="charm bracelet" />
+            <div class="card-body text-center">
+              <h5 class="card-title">Holiday Pearl Ring</h5>
+              <p class="text-muted">₹2,199</p>
+              <button class="btn btn-pink" onclick="addToCart({id:22, name:'Holiday Pearl Ring', price:2199, quantity:1})">
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🌸 Footer -->
+  <footer class="text-center py-4 bg-light text-muted">
+    <p class="mb-0">© 2025 Pandora Boutique. All Rights Reserved.</p>
+  </footer>
+
+  <script src="bootstrap/bootstrap.bundle.min.js"></script>
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>

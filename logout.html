@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logout | Pandora Boutique</title>
+
+  <link rel="icon" type="image/png" href="images/favicon.png">
+
+   <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="background:#fff5f7;">
+
+<div class="d-flex justify-content-center align-items-center" style="height:100vh;">
+  <div class="card shadow p-4 text-center" style="max-width:350px;">
+    <h3 class="text-pink fw-bold mb-2">Logging Out...</h3>
+    <div class="spinner-border text-pink mt-3 mb-3"></div>
+    <small class="text-muted">Please wait...</small>
+  </div>
+</div>
+
+<script src="bootstrap/bootstrap.bundle.min.js"></script>
+
+
+<script>
+  // Clear login session
+  localStorage.removeItem("pandoraUser");
+
+  // Set logout success flag
+  localStorage.setItem("logoutSuccess", "true");
+
+  // Redirect to homepage
+  setTimeout(() => {
+    window.location.href = "index.html";
+  }, 1500);
+</script>
+
+</body>
+</html>

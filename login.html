@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | Pandora Boutique</title>
+  <link rel="icon" type="image/png" href="images/favicon.png" />
+  <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- 🌸 Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand text-pink fw-bold" href="index.html">PANDORA</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="shopby.html">Shop By</a></li>
+          <li class="nav-item"><a class="nav-link" href="collections.html">Collections</a></li>
+          <li class="nav-item"><a class="nav-link active text-pink" href="login.html">Login</a></li>
+          <li class="nav-item"><a class="nav-link" href="cart.html">Cart 🛒</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 🌸 Login Section -->
+  <section class="d-flex justify-content-center align-items-center" style="min-height: 100vh; background-color: #fff5f7;">
+    <div class="card p-4 shadow-sm" style="width: 350px; margin-top: 80px;">
+      <h3 class="text-center text-pink mb-3">Welcome Back!</h3>
+      <form id="loginForm" novalidate>
+        <div class="mb-3">
+          <label class="form-label">Email ID</label>
+          <input type="email" class="form-control" placeholder="example@mail.com" required />
+          <div class="invalid-feedback">Please enter your email.</div>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-control" placeholder="********" required />
+          <div class="invalid-feedback">Please enter your password.</div>
+        </div>
+
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <a href="#" class="text-decoration-none text-muted small">Forgot Password?</a>
+          <a href="signup.html" class="text-decoration-none text-pink small">Join Now</a>
+        </div>
+
+        <button type="submit" class="btn btn-pink w-100">Login</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- 🌸 Footer -->
+  <footer class="text-center py-4 bg-light text-muted">
+    <p class="mb-0">© 2025 Pandora Boutique. All Rights Reserved.</p>
+  </footer>
+
+  <script src="bootstrap/bootstrap.bundle.min.js"></script>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
